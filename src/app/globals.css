@@ -1,0 +1,37 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg        : #0a0a0f;
+  --surface   : #13131a;
+  --border    : #1e1e2e;
+  --primary   : #e84142;
+  --text      : #f0f0f0;
+  --text-muted: #888;
+  --success   : #22c55e;
+  --error     : #ef4444;
+  --radius    : 12px;
+  --font      : 'Inter', system-ui, sans-serif;
+}
+
+html, body {
+  background : var(--bg);
+  color      : var(--text);
+  font-family: var(--font);
+  min-height : 100vh;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: var(--font);
+}
+
+input {
+  outline: none;
+  font-family: var(--font);
+}
